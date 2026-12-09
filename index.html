@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="#home">
+                MyPortfolio.
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-7">
+                    <p class="text-primary fw-bold">
+                        WELCOME TO MY PORTFOLIO
+                    </p>
+
+                    <h1>
+                        Halo, Saya <span>Nama Kamu</span>
+                    </h1>
+
+                    <h3>Junior Web Developer</h3>
+
+                    <p>
+                        Saya sedang belajar membuat website
+                        yang modern, menarik, dan responsif
+                        menggunakan teknologi web.
+                    </p>
+
+                    <a href="#projects" class="btn btn-primary me-2">
+                        Lihat Project
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline-primary">
+                        Hubungi Saya
+                    </a>
+                </div>
+
+                <div class="col-lg-5 text-center mt-4 mt-lg-0">
+                    <div class="profile-box">
+                        <i class="bi bi-person-circle"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section-padding">
+        <div class="container">
+
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">
+                Kenali saya lebih dekat
+            </p>
+
+            <div class="row align-items-center">
+
+                <div class="col-md-4 text-center">
+                    <div class="about-icon">
+                        <i class="bi bi-person-workspace"></i>
+                    </div>
+                </div>
+
+                <div class="col-md-8">
+                    <h3>Perkenalkan, Saya Nama Kamu</h3>
+
+                    <p>
+                        Saya adalah seorang pelajar yang memiliki
+                        ketertarikan dalam bidang teknologi dan
+                        pengembangan website.
+
+                        Saya senang mempelajari hal baru,
+                        terutama HTML, CSS, JavaScript, dan Bootstrap.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section-padding bg-light">
+        <div class="container">
+
+            <h2 class="section-title">My Skills</h2>
+            <p class="section-subtitle">
+                Teknologi yang sedang saya pelajari
+            </p>
+
+            <div class="row g-4">
+
+                <div class="col-md-3">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-html"></i>
+                        <h5>HTML</h5>
+                        <p>Membuat struktur website.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-css"></i>
+                        <h5>CSS</h5>
+                        <p>Mengatur tampilan website.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-js"></i>
+                        <h5>JavaScript</h5>
+                        <p>Membuat website interaktif.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="skill-card">
+                        <i class="bi bi-bootstrap"></i>
+                        <h5>Bootstrap</h5>
+                        <p>Membuat desain responsif.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+
+            <h2 class="section-title">My Projects</h2>
+            <p class="section-subtitle">
+                Beberapa proyek yang saya kerjakan
+            </p>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="project-card">
+                        <i class="bi bi-globe"></i>
+                        <h5>Personal Portfolio</h5>
+                        <p>
+                            Website untuk memperkenalkan
+                            diri dan kemampuan saya.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="project-card">
+                        <i class="bi bi-laptop"></i>
+                        <h5>Website Sekolah</h5>
+                        <p>
+                            Website informasi profil
+                            dan kegiatan sekolah.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="project-card">
+                        <i class="bi bi-code-slash"></i>
+                        <h5>Web Design</h5>
+                        <p>
+                            Latihan membuat desain
+                            halaman website.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section-padding bg-light">
+        <div class="container">
+
+            <h2 class="section-title">Contact Me</h2>
+            <p class="section-subtitle">
+                Silakan hubungi saya
+            </p>
+
+            <div class="contact-box">
+
+                <form id="contactForm">
+
+                    <div class="mb-3">
+                        <label class="form-label">Nama</label>
+
+                        <input type="text"
+                            class="form-control"
+                            placeholder="Masukkan nama"
+                            required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+
+                        <input type="email"
+                            class="form-control"
+                            placeholder="Masukkan email"
+                            required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Pesan</label>
+
+                        <textarea class="form-control"
+                            rows="4"
+                            placeholder="Tulis pesan kamu"
+                            required></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="btn btn-primary w-100">
+                        Kirim Pesan
+                    </button>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center p-3">
+        <p class="mb-0">
+            © 2026 My Personal Portfolio. All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
